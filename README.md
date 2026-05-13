@@ -25,6 +25,19 @@ FitCopilot is a smart web app built for anyone who wants a fitness and nutrition
 
 ---
 
+## Screenshots
+
+### Login
+![Login Screenshot](screenshots/1.png)
+
+### Chat
+![Chat Screenshot](screenshots/3.png)
+
+### Profile
+![Profile Screenshot](screenshots/2.png)
+
+---
+
 ## Architecture
 
 ```
