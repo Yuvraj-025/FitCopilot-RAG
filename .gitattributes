@@ -1,0 +1,4 @@
+# Force GitHub to prioritize Python by ignoring the frontend directory and package files in language statistics
+frontend/** linguist-vendored
+*.json linguist-generated
+*.lock linguist-generated
