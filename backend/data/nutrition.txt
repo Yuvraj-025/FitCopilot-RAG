@@ -1,0 +1,80 @@
+===MACRONUTRIENTS===
+Macronutrients are the three primary nutrients required in large amounts: proteins, carbohydrates, and fats.
+
+PROTEIN
+- Provides 4 calories per gram
+- Essential for muscle repair, growth, and enzyme production
+- Recommended intake: 1.6–2.2g per kg of bodyweight for active individuals
+- For bulking: aim for 2.0–2.2g/kg
+- For cutting: maintain high protein (2.2–2.5g/kg) to preserve muscle mass
+- Sources: chicken breast, eggs, whey protein, paneer, dal, fish, tofu, Greek yogurt
+
+CARBOHYDRATES
+- Provides 4 calories per gram
+- Primary energy source for high-intensity exercise
+- Types: Simple (fruits, sugar) and Complex (oats, rice, sweet potato, whole wheat)
+- Glycemic Index (GI): Low GI foods (oats, brown rice) release energy slowly; preferred for fat loss
+- Pre-workout: consume 30–60g carbs 1–2 hours before training
+- Post-workout: consume 40–80g fast carbs + protein within 45 minutes
+
+FATS
+- Provides 9 calories per gram
+- Essential for hormone production (testosterone, estrogen), brain health, joint lubrication
+- Healthy fats: avocado, nuts, olive oil, ghee (in moderation), fatty fish
+- Avoid trans fats (hydrogenated oils)
+- Recommended: 0.8–1.2g per kg of bodyweight
+
+===CALORIE CALCULATION===
+TDEE (Total Daily Energy Expenditure) = BMR × Activity Multiplier
+
+BMR (Mifflin-St Jeor):
+- Men: (10 × weight_kg) + (6.25 × height_cm) − (5 × age) + 5
+- Women: (10 × weight_kg) + (6.25 × height_cm) − (5 × age) − 161
+
+Activity Multipliers:
+- Sedentary (desk job, no exercise): BMR × 1.2
+- Lightly active (1–3 days/week): BMR × 1.375
+- Moderately active (3–5 days/week): BMR × 1.55
+- Very active (6–7 days/week): BMR × 1.725
+- Extremely active (athlete, physical job): BMR × 1.9
+
+Calorie Targets:
+- Bulk (muscle gain): TDEE + 250–500 calories
+- Cut (fat loss): TDEE − 300–500 calories
+- Maintenance: TDEE
+
+===BULKING PRINCIPLES===
+- Calorie surplus of 250–400 kcal above TDEE recommended for lean bulking
+- Minimize fat gain by keeping surplus moderate (dirty bulk = excessive fat)
+- Prioritize compound movements: squat, deadlift, bench press, overhead press, rows
+- Progressive overload is key: increase weight or reps each week
+- Sleep 7–9 hours for maximum muscle protein synthesis (MPS)
+- Carbs fuel glycogen stores; don't cut carbs while bulking
+
+===CUTTING PRINCIPLES===
+- Calorie deficit of 300–500 kcal below TDEE
+- Maintain high protein (2.2–2.5g/kg) to minimize muscle loss
+- Increase cardio gradually: 3–4 sessions of 30 min moderate-intensity per week
+- Strength train 3–4x per week to preserve muscle
+- Avoid excessive cardio (raises cortisol, increases muscle breakdown)
+- Refeed days (1x per week at maintenance) can help with adherence
+
+===HYDRATION===
+- Recommended: 35–45 ml per kg of bodyweight per day
+- Athletes: add 500–1000ml per hour of training
+- Dehydration of 2% body weight reduces performance by 10–20%
+- Signs of good hydration: pale yellow urine
+
+===MICRONUTRIENTS FOR FITNESS===
+Vitamin D: Supports testosterone production, bone health. Deficiency common in Indians.
+Magnesium: Required for 300+ enzymatic processes, muscle relaxation, sleep quality.
+Zinc: Critical for testosterone synthesis, immune function.
+Iron: Oxygen transport; deficiency causes fatigue. Important for vegetarians.
+B12: Energy metabolism, nerve health; often deficient in vegans.
+Omega-3: Anti-inflammatory, supports joint health, cardiovascular health.
+
+===MEAL TIMING===
+- Pre-workout (1–2 hours before): Complex carbs + moderate protein (e.g., oats + whey, banana + peanut butter)
+- Post-workout (30–45 min after): Fast protein + simple carbs (e.g., whey shake + banana, chicken + rice)
+- Before bed: Casein protein (cottage cheese, paneer) slows digestion, supports overnight MPS
+- Intermittent Fasting (16:8): Can aid fat loss; no significant muscle loss if protein is adequate

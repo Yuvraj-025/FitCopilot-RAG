@@ -1,0 +1,7 @@
+# Backend-specific ignores (root .gitignore handles the rest)
+
+# Vector store — re-generate with: python -m app.rag.ingest
+chroma_db/
+
+# Local env
+.env
